@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>🍳 Culinary Compass</h1>
+        <p>Find delicious recipes quickly and easily.</p>
+    </header>
+
+    <main class="container">
+        <section class="search-area">
+            <input type="text" id="recipe-input" placeholder="Enter an ingredient (e.g., chicken, pasta, vegan)">
+            <button id="search-btn">Search Recipes</button>
+        </section>
+
+        <section class="recipe-results">
+            <h2>Search Results</h2>
+            <div id="recipe-list" class="recipe-grid">
+                <div class="recipe-card placeholder">
+                    <img src="https://via.placeholder.com/300x200?text=Placeholder+Image" alt="Placeholder Recipe Image">
+                    <h3>Start Your Search</h3>
+                    <p>Use the input field above to find recipes based on your favorite ingredient!</p>
+                    <a href="#" class="view-btn">View Details</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Recipe Finder Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
